@@ -13,7 +13,7 @@ app.use(cookieParser());
 
 app.use(express.static(path.join(__dirname, 'client/dist')));
 app.use(cors({
-  origin: [process.env.FRONTEND_URL || process.env.FRONTEND_URL_SECOND] ,
+  origin: [process.env.FRONTEND_URL , process.env.FRONTEND_URL_SECOND] ,
 //   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   credentials: true
 })); 
